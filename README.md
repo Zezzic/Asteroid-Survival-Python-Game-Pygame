@@ -63,7 +63,7 @@ AsteroidSurvival/
 | Python | 3.11 (recomendado) |
 | Pygame | 2.6.1 |
 
-> ⚠️ **Atenção:** Python 3.14 ainda não têm suporte oficial do Pygame. Use Python 3.11.
+>  **Atenção:** Python 3.14 ainda não têm suporte oficial do Pygame. Use Python 3.11.
 
 ---
 
